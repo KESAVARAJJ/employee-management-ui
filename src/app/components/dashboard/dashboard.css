@@ -1,0 +1,45 @@
+ .dashboard-container {
+
+    min-height: 100vh;
+
+    background: #f4f6f9;
+
+}
+
+.dashboard-title {
+
+    font-size: 50px;
+
+    font-weight: bold;
+
+    margin-bottom: 40px;
+
+}
+
+.dashboard-card {
+
+    background: white;
+
+    padding: 50px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+
+}
+
+.dashboard-card h2 {
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+.dashboard-card p {
+
+    font-size: 20px;
+
+    color: gray;
+
+}

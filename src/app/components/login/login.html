@@ -1,0 +1,46 @@
+ <div class="login-container">
+
+  <div class="login-card">
+
+    <h1 class="title">
+      Employee Management System
+    </h1>
+
+    <h3 class="subtitle">
+      Login
+    </h3>
+
+    <input
+      type="text"
+      placeholder="Enter Username"
+      class="form-control mb-3"
+      [(ngModel)]="username"
+    >
+
+    <input
+      type="password"
+      placeholder="Enter Password"
+      class="form-control"
+      [(ngModel)]="password"
+    >
+
+    <!-- ERROR MESSAGE -->
+
+    <p class="text-danger mt-2">
+
+      {{ errorMessage }}
+
+    </p>
+
+    <button
+      class="btn btn-primary w-100 mt-3"
+      (click)="login()"
+    >
+
+      Login
+
+    </button>
+
+  </div>
+
+</div>
